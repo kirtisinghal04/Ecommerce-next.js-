@@ -127,8 +127,8 @@ export default function AdminPage() {
 
         <div className="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-6">
           <p className="text-sm text-yellow-800">
-            <strong>Admin API Key Required:</strong> Set your API key below to add or update products.
-            Default key: <code className="bg-yellow-100 px-2 py-1 rounded">admin-secret-key</code>
+            <strong> API Key Required:</strong> Set your API key below to add or update products.
+            Default key: <code className="bg-yellow-100 px-2 py-1 rounded">admin123</code>
           </p>
         </div>
 

@@ -141,7 +141,7 @@ const sampleProducts = [
 async function seedDatabase() {
   try {
     console.log('Connecting to MongoDB...');
-    await mongoose.connect(MONGODB_URI);
+    await mongoose.connect('mongodb://127.0.0.1:27017/ecommerce');
     console.log('Connected to MongoDB successfully!');
 
     console.log('Clearing existing products...');
